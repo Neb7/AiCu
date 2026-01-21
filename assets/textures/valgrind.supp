@@ -1,0 +1,189 @@
+{
+   <raylib_init_window>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:InitWindow
+}
+
+{
+   <raylib_load_texture>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:LoadTexture*
+}
+
+{
+   <raylib_load_sound>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:LoadSound*
+}
+
+{
+   <raylib_load_music>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:LoadMusicStream*
+}
+
+{
+   <raylib_init_audio>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:InitAudioDevice
+}
+
+{
+   <glfw_init>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:glfwInit*
+}
+
+{
+   <glfw_create_window>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:glfwCreateWindow
+}
+
+{
+   <opengl_context>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libGL.so*
+}
+
+{
+   <x11_display>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:XOpenDisplay
+}
+
+{
+   <x11_internals>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libX11.so*
+}
+
+{
+   <pulse_audio>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libpulse*.so*
+}
+
+{
+   <alsa_audio>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libasound.so*
+}
+
+{
+   <dbus>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libdbus*.so*
+}
+
+{
+   <nvidia_driver>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libnvidia*.so*
+}
+
+{
+   <mesa_driver>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   obj:*/libmesa*.so*
+}
+
+{
+   <dlopen_internals>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:dlopen*
+}
+
+{
+   <pthread_create>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:pthread_create*
+}
+
+{
+   <glibc_internals>
+   Memcheck:Leak
+   match-leak-kinds: all
+   ...
+   fun:_dl_*
+}
+
+{
+   <llvm_reachable>
+   Memcheck:Leak
+   match-leak-kinds: reachable
+   ...
+   obj:*/libLLVM*.so*
+}
+
+{
+   <radeonsi_reachable>
+   Memcheck:Leak
+   match-leak-kinds: reachable
+   ...
+   obj:*/radeonsi_dri.so
+}
+
+{
+   <mesa_reachable>
+   Memcheck:Leak
+   match-leak-kinds: reachable
+   ...
+   obj:*/dri/*.so
+}
+
+{
+   <dl_load_invalid_read>
+   Memcheck:Addr8
+   ...
+   fun:is_dst
+}
+
+{
+   <dl_load_strncmp>
+   Memcheck:Addr8
+   fun:strncmp
+   fun:is_dst
+}
+
+{
+   <dl_dst_substitute>
+   Memcheck:Addr8
+   fun:strncmp
+   fun:is_dst
+   fun:_dl_dst_substitute
+}
