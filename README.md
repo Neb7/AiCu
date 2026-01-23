@@ -71,7 +71,6 @@ make bonus
 # Avec l'entrée standard
 ./alum1_bonus
 ```
-
 La version bonus inclut :
 - Interface 3D avec Raylib
 - Effets sonores et musique
