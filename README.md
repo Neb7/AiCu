@@ -51,3 +51,33 @@ L'IA utilise une stratégie modulo 4 :
 ```bash
 valgrind --leak-check=full --track-fds=yes ./alum1 map/easy
 ```
+
+## Auteur
+
+ - Benjamin PICARD
+ - Alexis HEITZ
+
+## Bonus
+
+Pour compiler la version bonus avec interface graphique :
+```bash
+make bonus
+```
+
+```bash
+# Avec un fichier de map
+./alum1_bonus map/easy
+
+# Avec l'entrée standard
+./alum1_bonus
+```
+
+La version bonus inclut :
+- Interface 3D avec Raylib
+- Effets sonores et musique
+- Écrans de victoire/défaite personnalisés
+
+![Écran de victoire](assets/textures/victory.png)
+
+![Écran de défaite](assets/textures/defeat.png)
+
